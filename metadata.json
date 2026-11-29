@@ -1,0 +1,6 @@
+{
+  "name": "Teddy's Total Body — Personal Training & Fitness Coaching",
+  "description": "Personalized fitness coaching, structured workouts, nutrition guidance, and accountability by Teddy Anderson in San Leandro, CA and online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
