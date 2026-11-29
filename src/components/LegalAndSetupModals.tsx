@@ -105,8 +105,9 @@ export function LegalAndSetupModals({
                       Consultation Database &amp; Calendar Export (.ics)
                     </p>
                     <p className="text-xs text-[#202B3C]/65">
-                      Active locally with live double-booking prevention, reschedule, and cancel
-                      endpoints.
+                      {integrationStatus?.kvConfigured
+                        ? 'Connected to persistent Redis/KV cloud storage with live slot conflict checks.'
+                        : 'Active locally (set KV_REST_API_URL and KV_REST_API_TOKEN on Vercel for persistent cloud storage across serverless cold starts).'}
                     </p>
                   </div>
                 </li>

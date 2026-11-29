@@ -82,6 +82,7 @@ export interface LiveGoogleReview {
 
 export interface IntegrationStatus {
   databaseReady: boolean;
+  kvConfigured?: boolean;
   emailConfigured: boolean;
   crmConfigured: boolean;
   smsConfigured: boolean;
